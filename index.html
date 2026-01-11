@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevPortfolio - DevOps Разработчик</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav id="navigation" class="nav">
+        <div class="nav-container">
+            <button class="logo-btn" id="homeBtn">
+                <div class="logo-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <span class="logo-text">Khan</span>
+            </button>
+
+            <div class="nav-links">
+                <button class="nav-link" data-section="about">Обо мне</button>
+                <button class="nav-link" data-section="projects">Проекты</button>
+                <button class="nav-link" data-section="skills">Навыки</button>
+                <button class="nav-link" data-section="contact">Контакты</button>
+            </div>
+
+            <button class="cta-btn" data-section="contact">Связаться</button>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Мобильное меню -->
+        <div class="mobile-menu" id="mobileMenu">
+            <button class="nav-link" data-section="about">Обо мне</button>
+            <button class="nav-link" data-section="projects">Проекты</button>
+            <button class="nav-link" data-section="skills">Навыки</button>
+            <button class="nav-link" data-section="contact">Контакты</button>
+            <button class="cta-btn" data-section="contact">Связаться</button>
+        </div>
+    </nav>
+
+    <!-- Герой секция -->
+    <section id="hero" class="hero">
+        <div class="hero-background">
+            <div class="gradient-bg"></div>
+            <div class="radial-gradient"></div>
+            <div class="particles" id="particles"></div>
+            <div id="heroCanvas" class="hero-canvas"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="availability-badge">
+                <i class="fas fa-code"></i>
+                <span>Открыт для новых проектов</span>
+            </div>
+
+            <h1 class="hero-title">
+                Создаю цифровые
+                <br>
+                <span class="gradient-text">Решения</span>
+            </h1>
+
+            <p class="hero-description">
+                DevOps инженер, специализируюсь на автоматизации инфраструктуры, CI/CD пайплайнах
+                и обеспечении надежности и масштабируемости облачных решений.
+            </p>
+
+            <div class="hero-buttons">
+                <button class="btn-primary" data-section="projects">
+                    Смотреть работы
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <button class="btn-secondary" data-section="contact">
+                    Написать мне
+                </button>
+            </div>
+
+            <!-- <div class="scroll-indicator">
+                <div class="scroll-arrow">
+                    <div class="scroll-dot"></div>
+                </div>
+            </div> -->
+        </div>
+    </section>
+
+    <!-- Секция "Обо мне" -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Обо мне</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="about-content">
+                <div class="about-left">
+                    <div class="avatar-container">
+                        <div class="avatar-glow"></div>
+                        <div class="avatar">
+                            <img src="images/myPhoto.jpg" alt="Ханболот А." class="avatar-image">
+                        </div>
+                    </div>
+
+                    <div class="highlights-grid">
+                        <div class="highlight-card">
+                            <i class="fas fa-code"></i>
+                            <p>5+ лет опыта</p>
+                        </div>
+                        <div class="highlight-card">
+                            <i class="fas fa-server"></i>
+                            <p>Автоматизация инфраструктуры</p>
+                        </div>
+                        <div class="highlight-card">
+                            <i class="fas fa-rocket"></i>
+                            <p>CI/CD и DevOps практики</p>
+                        </div>
+                        <div class="highlight-card">
+                            <i class="fas fa-users"></i>
+                            <p>Довольные клиенты</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-right">
+                    <h3>Автоматизирую инфраструктуру, строю надежные системы</h3>
+                    <p>
+                        Я DevOps инженер с фокусом на автоматизацию, мониторинг и обеспечение высокой доступности систем.
+                        Мой опыт в DevOps и системном администрировании позволяет создавать масштабируемые и отказоустойчивые
+                        инфраструктурные решения.
+                    </p>
+                    
+                    <div class="education">
+                        <h4>Образование:</h4>
+                        <div class="education-item">
+                            <strong>Высшее, Бакалавр</strong>
+                            <p>Санкт-Петербургский Государственный Университет Промышленных Технологий и Дизайна</p>
+                            <p>Институт - Информационных технологий и автоматизации</p>
+                            <p>Направление - Прикладная информатика в дизайне</p>
+                            <span class="education-years">2022-2026, Очная форма обучения</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Опыт" -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2>Опыт</h2>
+                <div class="divider"></div>
+                <p>Практический опыт работы над проектами в различных областях</p>
+            </div>
+
+            <div class="experience-container">
+                <div class="experience-card-main fade-in-up">
+                    <div class="experience-items">
+                        <div class="experience-item">
+                            <div class="experience-icon">
+                                <i class="fas fa-server"></i>
+                            </div>
+                            <div class="experience-content">
+                                <div class="experience-header">
+                                    <div>
+                                        <h3 class="experience-title">Опыт в сфере Информационных систем и технологий</h3>
+                                        <p class="experience-subtitle">Курсовая работа</p>
+                                    </div>
+                                    <span class="experience-year">2024</span>
+                                </div>
+                                <p class="experience-description">
+                                    Разработал информационную систему для ресторана «Жетиген», которая автоматизировала процессы организации мероприятий — от приёма заявок до финансового учёта. Внедрение системы повысило оперативность обработки заказов на 40%, сократило количество ошибок при бронировании и планировании ресурсов на 35%, а также улучшило взаимодействие между отделами, что привело к росту удовлетворённости клиентов и увеличению повторных заказов.
+                                </p>
+                                <p class="experience-results">Результаты предоставлены в секции проектов</p>
+                            </div>
+                        </div>
+
+                        <div class="experience-item">
+                            <div class="experience-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <div class="experience-content">
+                                <div class="experience-header">
+                                    <div>
+                                        <h3 class="experience-title">Опыт в UI/UX и брендинге</h3>
+                                        <p class="experience-subtitle">Проект «Ночь-Ёхора»</p>
+                                    </div>
+                                    <span class="experience-year">2025</span>
+                                </div>
+                                <p class="experience-description">
+                                    Разработал полный фирменный стиль и брендбук для ежегодного фестиваля бурятского танца «Ночь-Ёхора» в Улан-Удэ. Создал логотип, визуальную стратегию, айдентику и носители (афиши, мерч, соцсети). Реализованная концепция «В круге света» усилила эмоциональную вовлечённость участников и повысила узнаваемость фестиваля на 50% в социальных сетях. Дизайн-решения также способствовали росту посещаемости мероприятия среди молодёжи и туристов.
+                                </p>
+                                <p class="experience-results">Результаты предоставлены в секции проектов</p>
+                            </div>
+                        </div>
+
+                        <div class="experience-item">
+                            <div class="experience-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="experience-content">
+                                <div class="experience-header">
+                                    <div>
+                                        <h3 class="experience-title">Опыт в веб-разработке и DevOps</h3>
+                                        <p class="experience-subtitle">Дипломная работа</p>
+                                    </div>
+                                    <span class="experience-year">2026</span>
+                                </div>
+                                <p class="experience-description">
+                                    Спроектировал и разработал веб-платформу для бронирования загородного жилья с учётом специфики малых отелей и коттеджей. Реализовал полный цикл: от анализа рынка и проектирования UX/UI до создания клиент-серверной архитектуры с использованием современного стека (Next.js, Node.js, PostgreSQL, Firebase) и внедрением уникальной геймифицированной программы лояльности «Виртуальный сад». Настроил DevOps-процессы (CI/CD через GitHub Actions, автоматический деплой на Vercel, контейнеризацию с Docker), что сократило время выхода обновлений на 70% и повысило стабильность работы платформы. Проект нацелен на увеличение прямых бронирований для владельцев и формирование лояльного сообщества путешественников.
+                                </p>
+                                <p class="experience-results">Результаты предоставлены в секции проектов</p>
+                            </div>
+                        </div>
+
+                        <div class="experience-item">
+                            <div class="experience-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div class="experience-content">
+                                <h3 class="experience-title">Дополнительный опыт</h3>
+                                <p class="experience-subtitle">В разработке</p>
+                                <p class="experience-description">
+                                    Постоянно совершенствую свои навыки в DevOps, изучаю новые технологии и практики автоматизации инфраструктуры. Работаю над личными проектами и участвую в коммерческих задачах.
+                                </p>
+                                <p class="experience-results">Результаты предоставлены в секции проектов</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Навыки и Технологии" -->
+    <section id="tech-skills" class="tech-skills">
+        <div class="container">
+            <div class="tech-skills-content">
+                <div class="tech-skills-title">
+                    <h2>Навыки и Технологии</h2>
+                </div>
+                <div class="tech-marquee-wrapper">
+                    <div class="tech-marquee">
+                        <div class="tech-marquee-content">
+                            <span class="tech-item">Linux</span>
+                            <span class="tech-item">PostgreSQL</span>
+                            <span class="tech-item">Docker</span>
+                            <span class="tech-item">Kubernetes</span>
+                            <span class="tech-item">Terraform</span>
+                            <span class="tech-item">Ansible</span>
+                            <span class="tech-item">AWS</span>
+                            <span class="tech-item">Azure</span>
+                            <span class="tech-item">GCP</span>
+                            <span class="tech-item">CI/CD</span>
+                            <span class="tech-item">GitLab</span>
+                            <span class="tech-item">Jenkins</span>
+                            <span class="tech-item">GitHub Actions</span>
+                            <span class="tech-item">Bash</span>
+                            <span class="tech-item">Python</span>
+                            <span class="tech-item">Prometheus</span>
+                            <span class="tech-item">Grafana</span>
+                            <span class="tech-item">Nginx</span>
+                            <span class="tech-item">React</span>
+                            <span class="tech-item">Next.js</span>
+                            <span class="tech-item">Node.js</span>
+                            <span class="tech-item">TypeScript</span>
+                            <span class="tech-item">JavaScript</span>
+                            <span class="tech-item">MongoDB</span>
+                            <span class="tech-item">MySQL</span>
+                            <span class="tech-item">Express</span>
+                            <span class="tech-item">Vue.js</span>
+                            <span class="tech-item">Angular</span>
+                            <span class="tech-item">Redis</span>
+                            <span class="tech-item">Elasticsearch</span>
+                            <span class="tech-item">Helm</span>
+                            <span class="tech-item">Istio</span>
+                        </div>
+                        <div class="tech-marquee-content" aria-hidden="true">
+                            <span class="tech-item">Linux</span>
+                            <span class="tech-item">PostgreSQL</span>
+                            <span class="tech-item">Docker</span>
+                            <span class="tech-item">Kubernetes</span>
+                            <span class="tech-item">Terraform</span>
+                            <span class="tech-item">Ansible</span>
+                            <span class="tech-item">AWS</span>
+                            <span class="tech-item">Azure</span>
+                            <span class="tech-item">GCP</span>
+                            <span class="tech-item">CI/CD</span>
+                            <span class="tech-item">GitLab</span>
+                            <span class="tech-item">Jenkins</span>
+                            <span class="tech-item">GitHub Actions</span>
+                            <span class="tech-item">Bash</span>
+                            <span class="tech-item">Python</span>
+                            <span class="tech-item">Prometheus</span>
+                            <span class="tech-item">Grafana</span>
+                            <span class="tech-item">Nginx</span>
+                            <span class="tech-item">React</span>
+                            <span class="tech-item">Next.js</span>
+                            <span class="tech-item">Node.js</span>
+                            <span class="tech-item">TypeScript</span>
+                            <span class="tech-item">JavaScript</span>
+                            <span class="tech-item">MongoDB</span>
+                            <span class="tech-item">MySQL</span>
+                            <span class="tech-item">Express</span>
+                            <span class="tech-item">Vue.js</span>
+                            <span class="tech-item">Angular</span>
+                            <span class="tech-item">Redis</span>
+                            <span class="tech-item">Elasticsearch</span>
+                            <span class="tech-item">Helm</span>
+                            <span class="tech-item">Istio</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Проекты" -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-header-top">
+                    <h2>Избранные проекты</h2>
+                    <a href="projects.html" class="projects-all-btn">Все</a>
+                </div>
+                <div class="divider"></div>
+                <p>Подборка проектов, демонстрирующих мои навыки в автоматизации, инфраструктуре и DevOps практиках</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Проекты будут сгенерированы JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Навыки" -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2>Навыки и экспертиза</h2>
+                <div class="divider"></div>
+                <p>Подтверждённый набор профессиональных компетенций, верифицированных платформой Хабр Карьера (ex. HeadHunter) в рамках тестирования специалиста</p>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Навыки будут сгенерированы JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Контакты" -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Давайте работать вместе</h2>
+                <div class="divider"></div>
+                <p>Есть проект? Давайте автоматизируем и оптимизируем вашу инфраструктуру вместе</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-form-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email адрес</label>
+                            <input type="email" id="email" name="email" placeholder="ivan@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Ваше сообщение</label>
+                            <textarea id="message" name="message" placeholder="Расскажите о вашем проекте..." rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary submit-btn">
+                            Отправить сообщение
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                  <div class="social-links">
+                        <a href="https://github.com/AbiybillaevKhanbolot" class="social-link" target="_blank">
+                            <i class="fab fa-github"></i>
+                            GitHub
+                        </a>
+                        <a href="https://linkedin.com/in/ivanov-dev" class="social-link" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                            LinkedIn
+                        </a>
+                        <a href="https://t.me/khan_fs" class="social-link" target="_blank">
+                            <i class="fab fa-telegram"></i>
+                            Telegram
+                        </a>
+                        <a href="mailto:hanbolotabiybillaev01@gmail.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                            Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="partners-section">
+            <div class="container">
+                <p class="partners-title">Доверяют ведущие компании</p>
+                <div class="partners-grid">
+                    <div class="partner-logo">Яндекс</div>
+                    <div class="partner-logo">Сбер</div>
+                    <div class="partner-logo">Тинькофф</div>
+                    <div class="partner-logo">VK</div>
+                    <div class="partner-logo">Ozon</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-left">
+                        <button class="logo-btn" id="footerHomeBtn">
+                            <div class="logo-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <span class="logo-text">Khan</span>
+                        </button>
+                        <p class="copyright">© 2026 Все права защищены.</p>
+                    </div>
+
+                    <div class="footer-links">
+                        <button class="footer-link" data-section="about">Обо мне</button>
+                        <button class="footer-link" data-section="projects">Проекты</button>
+                        <button class="footer-link" data-section="skills">Навыки</button>
+                        <button class="footer-link" data-section="contact">Контакты</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Уведомление -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Наложение шума -->
+    <div class="noise-overlay"></div>
+
+    <!-- Модальное окно для PDF -->
+    <div id="pdfModal" class="pdf-modal">
+        <div class="pdf-modal-content">
+            <div class="pdf-modal-header">
+                <h3 id="pdfModalTitle">Просмотр документа</h3>
+                <button class="pdf-modal-close" id="pdfModalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div id="pdfModalWarning" class="pdf-modal-warning" style="display: none;">
+                <i class="fas fa-exclamation-triangle"></i>
+                <span>Данный проект является коммерческим и защищен авторским правом. Материалы представлены исключительно в портфолио и не подлежат копированию или распространению.</span>
+            </div>
+            <div class="pdf-modal-body">
+                <iframe id="pdfViewer" src="" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
